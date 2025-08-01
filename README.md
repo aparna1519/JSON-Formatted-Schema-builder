@@ -235,9 +235,9 @@ The generated JSON preview is:
 ---
 
 ## 👨‍💻 Author
-Akula Prudhvi  
-📧 [prudhviakula92@gmail.com](mailto:prudhviakula92@gmail.com)  
-🌐 [LinkedIn](https://www.linkedin.com/in/prudhvi1519/)  
+Pamu Aparna  
+📧 [pamuaparna59@gmail.com](mailto:pamuaparna59@gmail.com)  
+🌐 [LinkedIn](https://www.linkedin.com/in/aparna1059/)  
 
 ---
 
